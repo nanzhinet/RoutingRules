@@ -10240,6 +10240,7 @@ domain:aixueche.com
 domain:aixuejun.com
 domain:aixuekku.com
 domain:aixuetang.com
+domain:aixuex8.com
 domain:aixuexi.com
 domain:aixyy.com
 domain:aixzu.com
@@ -30921,6 +30922,7 @@ domain:enrz.com
 domain:ens4.com
 domain:enshide.com
 domain:enshijob.com
+domain:enshiparking.com
 domain:ensignworld.com
 domain:enstylement.com
 domain:ent001.com
@@ -43018,6 +43020,7 @@ domain:hfhouse.com
 domain:hfhuamei.com
 domain:hfi-health.com
 domain:hfish.net
+domain:hfjiyuan.com
 domain:hfjnxh.com
 domain:hfjscn.com
 domain:hfjsj.com
@@ -57575,6 +57578,7 @@ domain:lattebank.com
 domain:lattecake.com
 domain:lattefinance.com
 domain:lattice.vip
+domain:lattoflex-cn.com
 domain:laungee.com
 domain:laupqc.com
 domain:laurelfilms.com
@@ -62179,6 +62183,7 @@ domain:mcyz.com
 domain:mczhihui.com
 domain:mczsok.com
 domain:mczwlt.net
+domain:mczytech.com
 domain:mczyz.com
 domain:mczz.net
 domain:md5ma.com
@@ -95032,7 +95037,6 @@ domain:xckpjs.com
 domain:xckssw.com
 domain:xckszx.com
 domain:xclawyers.org
-domain:xclient.info
 domain:xcloudbase.com
 domain:xcmad.com
 domain:xcmg-dkrob.com
